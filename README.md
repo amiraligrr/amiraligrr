@@ -9,8 +9,9 @@
   <img src="https://img.shields.io/badge/Status-Actively_Building-58A6FF?style=flat-square" alt="Status" />
   <img src="https://img.shields.io/badge/National_Award-Alborz_Prize_2026-58A6FF?style=flat-square" alt="Alborz Prize" />
 </div>
-
+### 👋 Hello, I'm Amirali Granmayeh.
 ## 👨‍💻 About Me
+
 I am a 16-year-old Full-Stack Developer and Tech Founder based in Iran. I specialize in building scalable SaaS platforms, designing robust backends, and integrating AI into real-world applications. 
 
 Currently a student at **SAMPAD** (National Organization for Development of Exceptional Talents), I balance advanced academics with shipping production-ready software. I have published **8+ mobile applications** on Iranian app stores (Myket & Bazaar) with a growing user base of **over 1,000 organic installs**, and more in the pipeline. I am also a **National Alborz Prize Laureate (2026)**.
@@ -64,4 +65,4 @@ Currently a student at **SAMPAD** (National Organization for Development of Exce
 - **GitHub:** [github.com/amiraligrr](https://github.com/amiraligrr)
 - **Email:** [amiralig13899@gmail.com](mailto:amiralig13899@gmail.com) | founder@yourlifeos.ir
 
-*Building products that matter. One line of code at a time.*
+
