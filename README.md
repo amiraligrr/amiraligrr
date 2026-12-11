@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/National_Award-Alborz_Prize_2026-58A6FF?style=flat-square" alt="Alborz Prize" />
 </div>
 
-## 👋 Hello, I'm Amirali Granmayeh.
+## 👋 Hello, I'm Amirali Granmayeh.(امیرعلی گرانمایه)
 
 ## 👨‍💻 About Me
 
