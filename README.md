@@ -9,7 +9,9 @@
   <img src="https://img.shields.io/badge/Status-Actively_Building-58A6FF?style=flat-square" alt="Status" />
   <img src="https://img.shields.io/badge/National_Award-Alborz_Prize_2026-58A6FF?style=flat-square" alt="Alborz Prize" />
 </div>
+
 ## 👋 Hello, I'm Amirali Granmayeh.
+
 ## 👨‍💻 About Me
 
 I am a 16-year-old Full-Stack Developer and Tech Founder based in Iran. I specialize in building scalable SaaS platforms, designing robust backends, and integrating AI into real-world applications. 
